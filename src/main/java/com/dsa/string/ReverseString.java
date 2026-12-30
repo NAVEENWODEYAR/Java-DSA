@@ -16,9 +16,8 @@ public class ReverseString {
      */
     static String reverse(String str) {
 
-        StringBuilder reversed = new StringBuilder();
-
         // Traverse the string from the last character.
+        StringBuilder reversed = new StringBuilder();
         for (int i = str.length() - 1; i >= 0; i--) {
             reversed.append(str.charAt(i));
         }
@@ -26,6 +25,7 @@ public class ReverseString {
         return reversed.toString();
     }
 
+    
     public static void main(String[] args) {
 
         // LeetCode-style test cases
