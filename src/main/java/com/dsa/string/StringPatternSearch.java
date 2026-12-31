@@ -22,12 +22,10 @@ public class StringPatternSearch {
         }
 
         for (int i = 0; i <= n - m; i++) {
-
             int j = 0;
 
             // Compare pattern characters with text characters.
-            while (j < m &&
-                    text.charAt(i + j) == pattern.charAt(j)) {
+            while (j < m && text.charAt(i + j) == pattern.charAt(j)) {
 
                 j++;
             }
@@ -42,7 +40,6 @@ public class StringPatternSearch {
     }
 
     public static void main(String[] args) {
-
         System.out.println(
             findPattern("sadbutsad", "sad")
         );
